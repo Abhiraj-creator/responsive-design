@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-size: 10px;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+main #view1 {
+  height: 85vh;
+  width: 100%;
+  clip-path: polygon(0 0, 100% 0%, 100% 100%, 0 100%);
+  background-color: rgba(255, 255, 255, 0.797);
+  border-bottom-right-radius: 10rem;
+  border-bottom-left-radius: 10rem;
+  padding: 2rem 3rem;
+}
+main #view1 nav {
+  height: 8rem;
+  width: 100%;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  border-radius: 5rem;
+  background-color: black;
+  -webkit-border-radius: 4.7rem;
+  -moz-border-radius: 5rem;
+  -ms-border-radius: 5rem;
+  -o-border-radius: 5rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+}
+main #view1 nav a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.568);
+}
+main #view1 nav h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  background-color: #9efe52;
+}
+main #view1 .text {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+main #view1 .text .top {
+  text-align: center;
+  margin-top: 4rem;
+}
+main #view1 .text .top h1 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 100;
+}
+main #view1 .text .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+main #view1 .text .bottom .left {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+main #view1 .text .bottom .left p {
+  text-align: center;
+  width: 100%;
+  font-size: 1.3rem;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.3;
+  opacity: 0.7;
+}
+main #view1 .text .bottom .left button {
+  padding: 1rem 3rem;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-weight: 400;
+  font-size: 1.7rem;
+  border: none;
+  outline: none;
+  background-color: #9efe52;
+  border-radius: 2rem;
+  -webkit-border-radius: 2rem;
+  -moz-border-radius: 2rem;
+  -ms-border-radius: 2rem;
+  -o-border-radius: 2rem;
+}
+main #view1 .text .bottom .center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main #view1 .text .bottom .center img {
+  height: 23rem;
+  border-radius: 1rem;
+  -webkit-border-radius: 1rem;
+  -moz-border-radius: 1rem;
+  -ms-border-radius: 1rem;
+  -o-border-radius: 1rem;
+}
+main #view1 .text .bottom .right {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+main #view1 .text .bottom .right .stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 2rem;
+  color: #9efe52;
+}
+main #view1 .text .bottom .right h1 {
+  font-size: 3rem;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+main #view1 .text .bottom .right h5 {
+  font-size: 1rem;
+  font-weight: 100;
+  opacity: 0.5;
+}
+
+@media (min-width: 1200px) {
+  main {
+    height: 100%;
+    width: 100%;
+  }
+  main #view1 {
+    height: 95vh;
+    width: 100%;
+    border-radius: 2rem;
+    -webkit-border-radius: 2rem;
+    -moz-border-radius: 2rem;
+    -ms-border-radius: 2rem;
+    -o-border-radius: 2rem;
+  }
+  main #view1 nav {
+    height: 6rem;
+  }
+  main #view1 nav a {
+    font-size: 2rem;
+  }
+  main #view1 h2 {
+    font-size: 2.5rem;
+  }
+  main #view1 .text {
+    gap: 1.5rem;
+  }
+  main #view1 .text .top h1 {
+    font-size: 4rem;
+    line-height: 1;
+  }
+  main #view1 .text .bottom {
+    gap: 2rem;
+  }
+  main #view1 .text .bottom .left p {
+    font-size: 2rem;
+    width: 80%;
+  }
+  main #view1 .text .bottom .left button {
+    font-size: 2rem;
+    padding: 1.7rem 5rem;
+  }
+  main #view1 .text .bottom .center img {
+    height: 20rem;
+  }
+  main #view1 .text .bottom .right {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+  main #view1 .text .bottom .right .stars {
+    font-size: 3rem;
+  }
+  main #view1 .text .bottom .right h1 {
+    font-size: 5rem;
+  }
+  main #view1 .text .bottom .right h5 {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+  }
+}/*# sourceMappingURL=style.css.map */
